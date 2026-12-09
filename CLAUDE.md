@@ -32,6 +32,7 @@ Cada pasta de linguagem tem seu próprio `.gitignore` com os artefatos dela; o `
 
 ## Padrões dos arquivos de cada dia
 - Cada dia tem `part1(data)` e `part2(data)` recebendo o input inteiro como string (sem espaço/linha final) e um `main` que lê o input e imprime `Parte 1: …` / `Parte 2: …`.
+- `part1`/`part2` têm um comentário de documentação curto dizendo **o que** calculam, nas palavras do usuário/Claude (sem copiar o enunciado): docstring em Python, `///` em Rust, `//` antes da função em Go, `/** */` em Java. Comentários internos explicam o **como**, quando não for óbvio.
 - Retorno padrão numérico (`int`/`i64`/`int`/`long`); trocar por string quando a resposta for texto.
 - Testes ficam junto (Python/Rust/Go) ou espelhados (Java), sempre **parametrizados** com os exemplos do enunciado:
   - Python: `@pytest.mark.parametrize` (sem `unittest`)
